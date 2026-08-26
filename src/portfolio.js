@@ -160,15 +160,19 @@ const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
-      Stack: "Penetration Testing & Red Teaming", //Insert stack or technology you have experience in
+      Stack: "Penetration Testing", //Insert stack or technology you have experience in
       progressPercentage: "90%" //Insert relative proficiency in percentage
     },
     {
-      Stack: "Vulnerability Assessment & Audit (ISO 27001, ISO 9001 & PCIDSS)",
+      Stack: "Vulnerability Assessment",
+      progressPercentage: "95%"
+    },
+    {
+      Stack: "Audit (ISO 27001, ISO 9001 & PCIDSS)",
       progressPercentage: "85%"
     },
     {
-      Stack: "Security Incident Response & Assessment",
+      Stack: "Security Incident Response",
       progressPercentage: "90%"
     }
   ],
@@ -211,8 +215,8 @@ const workExperiences = {
 To know how to get github key look at readme.md */
 
 const openSource = {
-  showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
-  display: true // Set false to hide this section, defaults to true
+  showGithubProfile: "false", // Set true or false to show Contact profile using Github, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Some big projects you have worked on
@@ -249,44 +253,181 @@ const achievementSection = {
       footerLink: [
         {
           name: "View Folder",
-          url: "https://drive.google.com/drive/folders/1RsX3cAt_dXPk0K4t2a1nP4W2N9A5Nzg5"
+          url: "https://aspen.eccouncil.org/VerifyBadge?type=certification&a=70IiRie319foX3BwgfRy6OsKqb+N/eiQ3MZ4uaawuHE="
         }
       ]
     },
     {
-      title: "Google Cybersecurity Specialization",
-      subtitle:
-        "Completed 8-course professional certificate covering network security, Linux/SQL tools, asset management, threats, and vulnerabilities.",
-      image: require("./assets/images/googleCybersecurityLogo.png"),
-      imageAlt: "Google Cybersecurity Logo",
-      footerLink: [
-        {
-          name: "View Folder",
-          url: "https://drive.google.com/drive/folders/1RsX3cAt_dXPk0K4t2a1nP4W2N9A5Nzg5"
-        }
+        title: "Google IT Automation with Python Professional",
+        subtitle:
+          "Successfully completed the 6-course Google IT Automation with Python Professional Certificate on Coursera, mastering Python programming, Git/GitHub version control, IT infrastructure automation, configuration management, and troubleshooting complex systems.",
+        image: require("./assets/images/googleITAutomationLogo.png"),
+        imageAlt: "Google IT Automation Logo",
+        footerLink: [
+          {
+            name: "View Folder",
+            url: "https://www.coursera.org/account/accomplishments/specialization/BPJQXDF2Z472"
+          }
+        ]
+      },
+      {
+        title: "Google Project Management Professional",
+        subtitle:
+          "Successfully completed the 6-course Google Project Management Specialization on Coursera, mastering traditional and Agile (Scrum) project lifecycles, risk management, scope planning, and real-world execution.",
+        image: require("./assets/images/googleProjectManagementLogo.png"),
+        imageAlt: "Google Project Management Logo",
+        footerLink: [
+          {
+            name: "View Folder",
+            url: "https://www.coursera.org/account/accomplishments/specialization/FBK5M7NHAMXG"
+          }
+        ]
+      },
+      {
+        title: "Google Cybersecurity Professional Certificate",
+        subtitle:
+          "Successfully completed the 8-course Google Cybersecurity Professional Certificate on Coursera, acquiring expertise in security frameworks, network protection, SIEM tools, Python scripting, Linux, and incident response strategies.",
+        image: require("./assets/images/googleCybersecurityLogo.png"),
+        imageAlt: "Google Cybersecurity Logo",
+        footerLink: [
+          {
+            name: "View Folder",
+            url: "https://www.coursera.org/account/accomplishments/specialization/VV76XRXEVAG5"
+          }
+        ]
+      },
+      {
+        title: "Google Business Intelligence Professional",
+        subtitle:
+          "Successfully completed the 3-course Google Business Intelligence Certificate on Coursera, gaining hands-on skills in data modeling, BigQuery SQL analysis, extract-transform-load (ETL) processes, and interactive Tableau dashboards.",
+        image: require("./assets/images/googleBusinessIntelligenceLogo.png"),
+        imageAlt: "Google Business Intelligence Logo",
+        footerLink: [
+          {
+            name: "View Folder",
+            url: "https://www.coursera.org/account/accomplishments/specialization/D088UZ9U48WV"
+          }
+        ]
+      },
+      {
+        title: "Google AI Essentials Specialization",
+        subtitle:
+          "Successfully completed the Google AI Essentials Specialization on Coursera, mastering practical AI concepts, generative tools, effective prompt engineering, and ethical AI integration for enhanced workplace productivity.",
+        image: require("./assets/images/googleAIEssentialsLogo.png"),
+        imageAlt: "Google AI Essentials Logo",
+        footerLink: [
+          {
+            name: "View Folder",
+            url: "https://www.coursera.org/account/accomplishments/specialization/Z4TIQH5D47XP"
+          }
+        ]
+      },
+      {
+        title: "Google Prompting Essentials Specialization",
+        subtitle:
+          "Successfully completed the Google Prompting Essentials Specialization on Coursera, developing proficiency in designing advanced prompts, leveraging AI as an expert partner, and streamlining workflow automation.",
+        image: require("./assets/images/googlePromptingEssentialsLogo.png"),
+        imageAlt: "Google Prompting Essentials Logo",
+        footerLink: [
+          {
+            name: "View Folder",
+            url: "https://www.coursera.org/account/accomplishments/specialization/K7P1MT0B7539"
+          }
       ]
     },
     {
-      title: "Web Penetration Tester & Security Analyst",
-      subtitle: "Certified Web Penetration Tester by Cyber Academy and Cybersecurity Analyst training.",
-      image: require("./assets/images/cyberacademy-logo-r.webp"),
+      title: "Web Penetration Testing Fundamental",
+      subtitle: "Certificate of completion for Web Penetration Testing Fundamental training.",
+      image: require("./assets/images/web pentestfund.png"),
       imageAlt: "Cyber Academy Logo",
       footerLink: [
         {
-          name: "View Folder",
-          url: "https://drive.google.com/drive/folders/1RsX3cAt_dXPk0K4t2a1nP4W2N9A5Nzg5"
+          name: "View Certificate",
+          url: "https://www.cyberacademy.id/certificate/WPTF0103220046"
         }
       ]
     },
     {
-      title: "PCI DSS & Security Compliance",
-      subtitle: "Completed PCI DSS Awareness and PCI DSS Compliance with FortiWeb certifications.",
-      image: require("./assets/images/cyberacademy-logo-r.webp"),
-      imageAlt: "PCI DSS Logo",
+      title: "Cybersecurity Analyst",
+      subtitle: "Certificate of completion for Cybersecurity Analyst training.",
+      image: require("./assets/images/cyberan.png"),
+      imageAlt: "Cyber Academy Logo",
       footerLink: [
         {
-          name: "View Folder",
-          url: "https://drive.google.com/drive/folders/1RsX3cAt_dXPk0K4t2a1nP4W2N9A5Nzg5"
+          name: "View Certificate",
+          url: "https://www.cyberacademy.id/certificate/CSA0107220737"
+        }
+      ]
+    },
+    {
+      title: "Security Operation Center (SOC) Analyst",
+      subtitle: "Certificate of completion for Security Operation Center (SOC) Analyst training.",
+      image: require("./assets/images/socan.png"),
+      imageAlt: "Cyber Academy Logo",
+      footerLink: [
+        {
+          name: "View Certificate",
+          url: "https://www.cyberacademy.id/certificate/SOCA0103230324"
+        }
+      ]
+    },
+    {
+      title: "OSINT Analyst",
+      subtitle: "Certificate of completion for OSINT Analyst training.",
+      image: require("./assets/images/osint.png"),
+      imageAlt: "Cyber Academy Logo",
+      footerLink: [
+        {
+          name: "View Certificate",
+          url: "https://www.cyberacademy.id/certificate/OSINTA0104230569"
+        }
+      ]
+    },
+    {
+      title: "Web Penetration Testing",
+      subtitle: "Certificate of completion for Web Penetration Testing training.",
+      image: require("./assets/images/webpentest.png"),
+      imageAlt: "Cyber Academy Logo",
+      footerLink: [
+        {
+          name: "View Certificate",
+          url: "https://www.cyberacademy.id/certificate/WPTR0108231498"
+        }
+      ]
+    },
+    {
+      title: "Digital Forensic Analyst",
+      subtitle: "Certificate of completion for Digital Forensic Analyst training.",
+      image: require("./assets/images/digiforensics.png"),
+      imageAlt: "Cyber Academy Logo",
+      footerLink: [
+        {
+          name: "View Certificate",
+          url: "https://www.cyberacademy.id/certificate/DFA0103250748"
+        }
+      ]
+    },
+    {
+      title: "Secure Coding",
+      subtitle: "Certificate of completion for Secure Coding training.",
+      image: require("./assets/images/seccode.png"),
+      imageAlt: "Cyber Academy Logo",
+      footerLink: [
+        {
+          name: "View Certificate",
+          url: "https://www.cyberacademy.id/certificate/SC02105251699"
+        }
+      ]
+    },
+    {
+      title: "DevSecOps Engineer Final Project",
+      subtitle: "Credential for completing the DevSecOps Engineer Final Project.",
+      image: require("./assets/images/studidevops.png"),
+      imageAlt: "Credsverse Credential",
+      footerLink: [
+        {
+          name: "View Certificate",
+          url: "https://credsverse.com/credentials/3b89afbe-58a3-4305-a404-0b972e6fce70?preview=1"
         }
       ]
     }
@@ -363,7 +504,8 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+62-87880868503\n+62-82258061134",
+  number: "+62-87880868503",
+  number2: "+62-82258061134",
   email_address: "fahricupl@gmail.com"
 };
 

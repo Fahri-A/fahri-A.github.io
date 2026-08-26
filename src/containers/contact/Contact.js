@@ -41,6 +41,19 @@ export default function Contact() {
                   <br />
                 </>
               )}
+
+              {contactInfo.number2 && (
+                <>
+                  <a
+                    className="contact-detail"
+                    href={"tel:" + contactInfo.number2}
+                  >
+                    {contactInfo.number2}
+                  </a>
+                  <br />
+                  <br />
+                </>
+              )}
               <a
                 className="contact-detail-email"
                 href={"mailto:" + contactInfo.email_address}

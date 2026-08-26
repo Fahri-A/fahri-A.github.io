@@ -45,6 +45,7 @@ export default function ExperienceCard({cardInfo, isDark}) {
           src={cardInfo.companylogo}
           alt={cardInfo.company}
           onLoad={() => getColorArrays()}
+          style={{ borderRadius: "12px", objectFit: "contain" }}
         />
       </div>
       <div className="experience-text-details">
