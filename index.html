@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fahri Awaludin — Cybersecurity Analyst &amp; Penetration Tester</title>
+  <meta
+    name="description"
+    content="Interactive Web CV of Fahri Awaludin — Cybersecurity Analyst, Penetration Tester, Vulnerability Assessment &amp; Vulnerability Management Specialist with 7+ years in banking and financial services."
+  />
+  <meta name="author" content="Fahri Awaludin" />
+  <meta name="theme-color" content="#070B12" />
+
+  <!-- Open Graph / Social Sharing Preview -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Fahri Awaludin — Cybersecurity Analyst &amp; Penetration Tester" />
+  <meta
+    property="og:description"
+    content="7+ years in VAPT, Vulnerability Management (150+ enterprise assets), DevSecOps CI/CD pipelines, and ISO 27001 / PCI DSS audits."
+  />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Inline SVG Favicon (FA Monogram) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070B12'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2322D3EE' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%2322D3EE'%3EFA%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Instant Theme Initialization (Prevents flash of wrong theme) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("cv-theme");
+        var theme = saved === "light" || saved === "dark" ? saved : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Subtle Tactical Grid & Ambient Radial Glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-primary" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-secondary" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Fahri Awaludin Home">
+        <span class="brand-badge" aria-hidden="true">FA</span>
+        <span class="brand-text">
+          <strong>Fahri Awaludin</strong>
+          <small>VAPT &bull; DevSecOps</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#overview" data-nav="overview" data-i18n="nav.overview">Overview</a>
+        <a href="#experience" data-nav="experience" data-i18n="nav.experience">Experience</a>
+        <a href="#achievements" data-nav="achievements" data-i18n="nav.achievements">Achievements</a>
+        <a href="#skills" data-nav="skills" data-i18n="nav.skills">Skills</a>
+        <a href="#education" data-nav="education" data-i18n="nav.education">Education</a>
+        <a href="#contact" data-nav="contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <!-- Bilingual Toggle -->
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark and light theme"
+          title="Toggle Dark / Light Mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path><path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path><path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <!-- Print / Save PDF Button -->
+        <button type="button" class="btn-print" id="print-btn" title="Print or Save as PDF">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect width="12" height="8" x="6" y="14"></rect>
+          </svg>
+          <span data-i18n="nav.printPdf">Print / PDF</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="6" y2="6"></line>
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#overview" data-i18n="nav.overview">Overview</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#achievements" data-i18n="nav.achievements">Achievements</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#education" data-i18n="nav.education">Education</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Print-Only Header Contact Line -->
+    <div class="print-meta" id="print-meta" aria-hidden="true"></div>
+
+    <!-- HERO SECTION -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-status"></span>
+          </div>
+
+          <h1 class="hero-name" id="hero-name">Fahri Awaludin</h1>
+
+          <div class="hero-roles" id="hero-roles" aria-label="Specializations"></div>
+
+          <p class="hero-lead" id="hero-lead"></p>
+
+          <!-- Primary CTA & Quick Contact Row -->
+          <div class="hero-actions">
+            <a id="cta-whatsapp" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span id="cta-whatsapp-label">Chat on WhatsApp</span>
+            </a>
+
+            <a id="cta-email" class="btn btn-secondary" href="#">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span id="cta-email-label">Email Me</span>
+            </a>
+
+            <button type="button" class="btn btn-ghost" id="copy-email-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+              <span id="copy-email-label">Copy Email</span>
+            </button>
+          </div>
+
+          <!-- Verified External Links -->
+          <div class="social-links" id="hero-socials"></div>
+        </div>
+
+        <!-- Right Column: Security Operator Dossier Card -->
+        <aside class="dossier-card" aria-label="Profile Dossier">
+          <div class="dossier-topbar">
+            <span class="dossier-label" id="dossier-label">SECURITY OPERATOR PROFILE</span>
+            <span class="dossier-indicator" aria-hidden="true">ACTIVE</span>
+          </div>
+
+          <div class="dossier-identity">
+            <div class="avatar-frame" id="avatar-frame">
+              <img
+                id="profile-photo"
+                alt="Fahri Awaludin profile photo"
+                width="104"
+                height="104"
+                decoding="async"
+              />
+              <div class="avatar-monogram" id="avatar-monogram" aria-hidden="true">FA</div>
+            </div>
+            <div class="dossier-meta">
+              <h2 id="dossier-name">Fahri Awaludin</h2>
+              <p class="dossier-location" id="dossier-location"></p>
+              <a id="dossier-cert-link" class="dossier-cert-pill" href="#" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+                <span id="dossier-cert-label">View Credentials</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="metrics-grid" id="hero-metrics"></div>
+
+          <div class="dossier-focus">
+            <span class="focus-label" id="focus-label">PRIMARY DOMAINS</span>
+            <div class="focus-tags" id="focus-tags"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01. OVERVIEW & CORE COMPETENCIES -->
+    <section class="section" id="overview">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="summary-eyebrow"></p>
+          <h2 class="section-title" id="summary-title"></h2>
+        </div>
+
+        <div class="summary-card">
+          <p class="summary-text" id="summary-text"></p>
+        </div>
+
+        <h3 class="subsection-title" id="competencies-subtitle"></h3>
+        <div class="competencies-grid" id="competencies-grid"></div>
+      </div>
+    </section>
+
+    <!-- 02. PROFESSIONAL EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <p class="section-eyebrow" id="experience-eyebrow"></p>
+            <h2 class="section-title" id="experience-title"></h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Experience domain filters">
+            <span class="filter-label" id="experience-filter-label"></span>
+            <div class="filter-pills" id="experience-filters"></div>
+          </div>
+        </div>
+
+        <div class="timeline" id="experience-timeline"></div>
+      </div>
+    </section>
+
+    <!-- 03. KEY ACHIEVEMENTS -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="achievements-eyebrow"></p>
+          <h2 class="section-title" id="achievements-title"></h2>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid"></div>
+      </div>
+    </section>
+
+    <!-- 04. TECHNICAL PROFICIENCIES -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <p class="section-eyebrow" id="skills-eyebrow"></p>
+            <h2 class="section-title" id="skills-title"></h2>
+          </div>
+
+          <div class="skill-search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="skill-search"
+              class="skill-search"
+              autocomplete="off"
+              aria-label="Filter technical skills"
+            />
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+        <p class="skills-empty" id="skills-empty" hidden></p>
+      </div>
+    </section>
+
+    <!-- 05. EDUCATION, CERTIFICATIONS & GITHUB -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" id="education-eyebrow"></p>
+          <h2 class="section-title" id="education-title"></h2>
+        </div>
+
+        <div class="credentials-layout">
+          <!-- Left: Academic Background -->
+          <div class="panel-card">
+            <h3 class="panel-title" id="education-sub"></h3>
+            <div class="edu-list" id="education-list"></div>
+          </div>
+
+          <!-- Right: Certifications + Additional Info -->
+          <div class="credentials-side">
+            <div class="panel-card">
+              <h3 class="panel-title" id="certifications-sub"></h3>
+              <div id="certifications-list"></div>
+            </div>
+
+            <div class="panel-card">
+              <h3 class="panel-title" id="additional-sub"></h3>
+              <dl class="info-list" id="additional-list"></dl>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Connected GitHub Card -->
+        <div class="panel-card github-card">
+          <div class="github-card-head">
+            <div class="github-head-left">
+              <span class="github-icon-wrap" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.02 11.02 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="panel-title no-margin" id="github-sub"></h3>
+                <p class="github-handle" id="github-handle"></p>
+              </div>
+            </div>
+            <a id="github-profile-btn" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer">
+              <span id="github-profile-btn-label">Open GitHub Profile</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path><path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+          <div class="github-repos-grid" id="github-repos"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. CONTACT CTA -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <p class="section-eyebrow" id="contact-eyebrow"></p>
+            <h2 class="section-title" id="contact-title"></h2>
+            <p class="contact-subtitle" id="contact-subtitle"></p>
+          </div>
+
+          <div class="contact-channels" id="contact-channels"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year"></span> <strong>Fahri Awaludin</strong>. <span id="footer-note"></span></p>
+      <p class="footer-mono">Jakarta, Indonesia &bull; ISO 27001 / PCI DSS / VAPT</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./data/profile.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
